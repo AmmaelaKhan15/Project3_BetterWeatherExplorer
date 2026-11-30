@@ -1,4 +1,4 @@
-# Better Weather Explorer 🌡️
+# Weather Explorer 🌡️
 **Author:** Ammaela Khan
 
 ## Project Plan
