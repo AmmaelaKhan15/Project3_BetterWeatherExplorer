@@ -22,10 +22,10 @@ Weather Explorer is a web application that allows users to search for current we
 ## Wireframe & Design Evolution (Before vs. After)
 I started by practicing Tailwind CSS and jQuery while matching the original layout from Project 2, then sketched a new wireframe and built the redesigned interface:
 
-- **Before (Initial Layout & Wireframe):
+- Before (Initial Layout & Wireframe):
 <img width="936" height="664" alt="before" src="https://github.com/user-attachments/assets/3c2e2653-0a1a-4dbb-a5cc-fd74fe5a100d" />
 <img width="1200" height="1600" alt="woreframe" src="https://github.com/user-attachments/assets/2e520cc3-e355-47a3-9d0f-4e938995796b" />
-- **After (Redesigned Layout & Wireframe):
+- After (Redesigned Layout & Wireframe):
 <img width="1401" height="674" alt="after" src="https://github.com/user-attachments/assets/f496ca67-19bc-40fd-bf1c-4d5fc77f3cab" />
 
 ## About the Application
