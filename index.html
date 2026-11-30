@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <script src="js/script.js" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body class="bg-gradient-to-br from-sky-100 via-blue-100 to-slate-200 min-h-screen flex flex-col items-center justify-between p-6 font-sans text-slate-800">
+
+    <!-- Header with the app name and a short description -->
+    <header class="text-center mb-6">
+        <h1 class="text-4xl font-extrabold tracking-tight text-slate-900">Weather Explorer 🌡️</h1>
+        <p class="text-base text-slate-600 mt-1">Real-time weather conditions anywhere in the world!</p>
+    </header>
+
+    <main class="bg-white/80 backdrop-blur-sm p-6 sm:p-8 rounded-3xl shadow-xl border border-white">
+
+        <!-- Form where the user can enter a city to search for -->
+        <form class="weatherForm flex flex-col sm:flex-row gap-3">
+
+            <label for="city" class="font-semibold">City name:</label>
+
+            <input
+                type="text"
+                id="city"
+                class="cityInput flex-1 px-4 py-3 text-base font-medium bg-white border border-slate-300 rounded-xl shadow-sm focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-sky-500"
+                placeholder="Enter a city (e.g. Helsinki, Tokyo)..."
+            >
+
+            <!-- Button to submit the city name -->
+            <button type="submit"
+            class="px-6 py-3 font-semibold bg-sky-600 hover:bg-sky-700 active:scale-95 text-white rounded-xl shadow-sm transition cursor-pointer"
+            >Get Weather
+            </button>
+
+        </form>
+
+        <!-- Recent Searches (created by jQuery)-->
+        <div class="recentSearches hidden mt-4 flex-wrap items-center gap-2"></div>
+
+        <!-- Weather Card (created by jQuery)-->
+        <div class="card hidden mt-6"></div>
+
+    </main>
+
+    <!-- Footer with information about the API used -->
+    <footer class="mt-8 text-center text-sm text-slate-500">
+    <p class="text-base">Powered by OpenWeather API • Built with jQuery & Tailwind CSS.</p>
+    </footer>
+
+</body>
+</html>
