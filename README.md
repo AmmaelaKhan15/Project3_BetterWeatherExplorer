@@ -15,9 +15,9 @@ Weather Explorer is a web application that allows users to search for current we
 - Display a clear error message if the input is empty or the city cannot be found.
 
 ## Web Links
-- **Published application:** https://YOUR-LIVE-SITE-URL.netlify.app
+- **Published application:** https://astounding-mousse-97682f.netlify.app/
 - **GitHub repository:** https://github.com/AmmaelaKhan15/Project3_BetterWeatherExplorer
-- **Project video presentation:** https://canva.link/ev99hf0rqx0z9hh
+- **Project video presentation:** https://canva.link/luhcrxz77exkdti
 
 ## Wireframe & Design Evolution (Before vs. After)
 I started by practicing Tailwind CSS and jQuery while matching the original layout from Project 2, then sketched a new wireframe and built the redesigned interface:
@@ -40,6 +40,7 @@ Users enter a city name and submit the form to retrieve live weather data from t
 - **JavaScript & jQuery** – Form event handling (`.on("submit")`), asynchronous API requests (`$.ajax`), DOM creation/updates, animations (`.fadeIn()`), and recent search buttons.
 - **OpenWeather API** – Current weather data source.
 - **Git & GitHub** – Version control and source code hosting.
+- - **Netlify** – For publishing the application.
 
 ## How to Use the Application
 1. Open the published Weather Explorer link.
